@@ -26,8 +26,4 @@ Built a recommendation engine using collaborative filtering and clustering techn
 ### 🏺 Ceramic Classification
 Applied unsupervised machine learning techniques including K-Means, PCA, and hierarchical clustering to classify ceramic samples based on chemical composition.
 
-## Connect With Me
 
-📧 vlobo2002@gmail.com
-
-💼 linkedin.com/in/vanessa-lobo878
