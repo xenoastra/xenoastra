@@ -1,7 +1,24 @@
-### Hi there I'm Vanessa , Toronto Met U Grad👋
+### Hi there I'm Vanessa👋
+Computer Science graduate from Toronto Metropolitan University with professional experience in SQL, data quality, database analysis, and Python automation.
 
-- 🌸 I’m currently working on a Process Scheduler
-- ✨ I’m currently learning Machine Learning
-- 💌 How to reach me: xenoastra.business@gmail.com
+I'm passionate about data science, machine learning, and analytics, with experience working with transactional datasets, database investigations, and machine learning projects. My goal is to combine software engineering, data analysis, and statistical modeling to solve real-world business problems.
 
-<img align="left" src="https://stars.ncp.nathanferns.xyz/xenoastra/image?allow_forks=true&bgcolor=adebed&textcolor=4b989c&titlecolor=3e9194&excluded_languages=CSS,PHP"/>
+##Technical Skills
+#Data Science & Analytics: Python (Pandas, NumPy, SciPy, Scikit-Learn, Matplotlib), SQL, Machine Learning
+#Data Analysis: Statistical Modeling, Visualization, Power BI, Tableau, Microsoft Excel
+Databases & Programming, PostgreSQL, SQL Server, JavaScript, Java, C, HTML/CSS
+
+##Featured Projects
+#📈 Stock Market Analysis
+Analyzing historical market data using Python, Pandas, and data visualization techniques to identify trends, volatility patterns, and opportunities for predictive modeling.
+
+#🎬 Movie Recommendation System
+Built a recommendation engine using collaborative filtering and clustering techniques to generate personalized movie recommendations from user rating data.
+
+#🏺 Ceramic Classification
+Applied unsupervised machine learning techniques including K-Means, PCA, and hierarchical clustering to classify ceramic samples based on chemical composition.
+
+
+##Connect With Me
+📧 vlobo2002@gmail.com
+💼 linkedin.com/in/vanessa-lobo878
